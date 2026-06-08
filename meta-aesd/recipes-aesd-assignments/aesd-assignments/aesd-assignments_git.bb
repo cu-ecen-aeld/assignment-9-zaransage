@@ -4,7 +4,7 @@ LICENSE = "MIT"
 LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/MIT;md5=0835ade698e0bcf8506ecda2f7b4f302"
 
 SRC_URI = "git://git@github.com/cu-ecen-aeld/assignments-3-and-later-zaransage.git;protocol=https;branch=master"
-SRCREV = "e6600c5ec0a7b538558a45850e5253b2c6d3f6a9"
+SRCREV = "ef2c12328de65ba073e844b858611ae2c752d8d6"
 
 #SRC_URI = "git://github.com/cu-ecen-aeld/assignments-3-and-later-zaransage.git;protocol=https;branch=4.17.2025"
 #SRCREV  = "fdcf15b185b2f7748390c0aa091d32c94fc829b8"

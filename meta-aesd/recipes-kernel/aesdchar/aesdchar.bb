@@ -8,7 +8,7 @@ SRC_URI = "git://git@github.com/cu-ecen-aeld/assignments-3-and-later-zaransage.g
 SRC_URI += "file://aesdchar_init.sh"                                                                                                                                                                    
                 
 PV = "1.0+git${SRCPV}"                                                                                                                                                                                  
-SRCREV = "e6600c5ec0a7b538558a45850e5253b2c6d3f6a9"
+SRCREV = "ef2c12328de65ba073e844b858611ae2c752d8d6"
                                                                                                                                                                                                         
 S = "${WORKDIR}/git"
 inherit module update-rc.d                                                                                                                                                                              
